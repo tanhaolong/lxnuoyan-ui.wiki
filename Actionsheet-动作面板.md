@@ -17,14 +17,14 @@ export default {
   components: {Actionsheet},
 };
 ```
-#### Actionsheet Props
+### Actionsheet Props
 
 | 参数 | 数据类型 | 默认值 | 必填 | 字段名称 | 备注 |
 |  --  | -- | -- | -- | -- | -- |
 | modelType  | Boolean | false | 是 | 是否显示 |
 | Action | Array | [] | 是 | 面板选项列表 | 例：[{id:1,value:'测试内容1'},{id:2,value:'测试内容2'},{id:3,value:'测试内容3'}] |
 
-#### Actionsheet Events
+### Actionsheet Events
 
 
 | 事件名称 | 数据类型 | 必填 | 字段名称 | 备注 |
