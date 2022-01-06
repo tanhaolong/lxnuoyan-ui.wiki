@@ -1,13 +1,13 @@
 ### 介绍
 底部弹起的模态面板，包含与当前情境相关的多个选项。
 
-### 全局方法：
+### 全局方法
 
 ```js
 <Actionsheet :Action="list" :modelType="false" @ActionChange="testClick" @CancelClick="testClick"  />
 ```
 
-### 局部方法：
+### 局部方法
 
 ```
 <Actionsheet :Action="list" :modelType="false" @ActionChange="testClick" @CancelClick="testClick"  />
