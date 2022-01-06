@@ -1,14 +1,14 @@
 ### 介绍
 对不同维度进行简单的标记和分类。
 
-###  全局方法：
+###  全局方法
 ```js
   <Tag type="primary">标签</Tag>
   <Tag type="success">标签</Tag>
   <Tag type="danger">标签</Tag>
   <Tag type="warning">标签</Tag>
  ```
-### 局部方法：
+### 局部方法
 ```js
   <Tag type="primary">标签</Tag>
   <Tag type="success">标签</Tag>
@@ -20,7 +20,7 @@ export default {
   components: {Tag},
 };
 ```
-#### Tag props
+### Tag props
 | 参数 | 数据类型 | 默认值 | 必填 | 字段名称 | 备注 |
 |  --  | -- | -- | -- | -- | -- |
 | plain | Boolean | false | 否 | 是否空心 |
@@ -32,7 +32,7 @@ export default {
 | color | String | #7B7F93 | 否 | 文本颜色 |
 | bgcolor | String | 空 | 否 | 背景颜色 |
 
-#### Tag Events
+### Tag Events
 
 | 事件名称 | 数据类型 | 必填 | 字段名称 | 备注 |
 |  --  | -- | -- | -- | -- |
